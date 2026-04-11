@@ -44,6 +44,14 @@ public class CirculoTest {
         double real = c.calcularArea();
         assertEquals(esperado, real, 0.0); // Margen de error 0.0
     }
+    
+    @Test
+    public void testCalcularPerimetro() {
+        Circulo c = new Circulo(2.0);
+        double esperado = Math.PI * 4; // PI * radio * 2
+        double real = c.calcularPerimetro();
+        assertEquals(esperado, real, 0.01); // Margen de error 0.01
+    }
     public CirculoTest() {
     }
 
