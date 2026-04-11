@@ -22,6 +22,14 @@ public class CirculoTest {
         assertEquals(0.0, c.getRadio(), "El radio debería ser 0");
     }
     
+    @Test
+    public void testGetRadio() {
+        Circulo c = new Circulo(5.0);
+        double esperado = 5.0;
+        double real = c.getRadio();
+        assertEquals(esperado, real);
+    }
+    
     public CirculoTest() {
     }
 
