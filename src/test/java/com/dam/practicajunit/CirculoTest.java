@@ -52,6 +52,14 @@ public class CirculoTest {
         double real = c.calcularPerimetro();
         assertEquals(esperado, real, 0.01); // Margen de error 0.01
     }
+    
+    @Test
+    public void testMostrarRadio() {
+        Circulo c = new Circulo(4.0);
+        double esperado = 4.0;
+        double real = Circulo.mostrarRadio(c);
+        assertEquals(esperado, real);
+    }
     public CirculoTest() {
     }
 
