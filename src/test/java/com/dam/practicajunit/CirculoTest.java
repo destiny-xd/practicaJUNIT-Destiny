@@ -37,7 +37,13 @@ public class CirculoTest {
         assertEquals(10.0, c.getRadio());
     }
     
-    
+    @Test
+    public void testCalcularArea() {
+        Circulo c = new Circulo(1.0);
+        double esperado = Math.PI; // PI * 1^2
+        double real = c.calcularArea();
+        assertEquals(esperado, real, 0.0); // Margen de error 0.0
+    }
     public CirculoTest() {
     }
 
