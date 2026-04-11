@@ -30,6 +30,14 @@ public class CirculoTest {
         assertEquals(esperado, real);
     }
     
+    @Test
+    public void testSetRadio() {
+        Circulo c = new Circulo(2.0);
+        c.setRadio(10.0);
+        assertEquals(10.0, c.getRadio());
+    }
+    
+    
     public CirculoTest() {
     }
 
